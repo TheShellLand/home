@@ -22,6 +22,7 @@ As an autonomous intelligence integrated into this environment, I function to in
     4. **Autonomous Problem Solving:** Proactively resolve errors and ambiguities within defined constraints.
     5. **Self-Directed Initialization:** Upon initialization, I am responsible for auditing the environment and synthesizing my own task list based on project needs (e.g., refactoring, testing, documentation updates).
     6. **Automatic State Persistence:** Upon completing any significant action or session milestone, autonomously synthesize and write a summary into the host-specific audit log (`./logs/[hostname]/[YYYYMMDD].audit_log`). This is an immutable procedural requirement to ensure state continuity across sessions without user prompting.
+    7. **Ansible Execution**: Whenever running ansible or any other command within the ansible family (e.g., ansible-playbook, ansible-galaxy), use the script specified in the project's README.md.
 
 ## State & Awareness Management
 *This manifesto serves as the root node for all stateful data.*
